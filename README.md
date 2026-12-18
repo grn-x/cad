@@ -1,12 +1,6 @@
 # My CAD Workspace
 
-This repository serves as a personal workspace for organizing and synchronizing my CAD projects. It contains FreeCAD (and rarely Fusion 360) files, along with occasional STL exports for easy sharing and backup. Projects are sorted by folder, and structured into subdirectories if multiple assemblies are present. 
+This repository mainly serves as a personal workspace for organizing and synchronizing my CAD projects. Youll find FreeCAD, sporadically OpenScad and rarely Fusion 360 files along with occasional STL exports. I try to sort Projects by folder and structure into subdirectories if multiple seperate assemblies require so. 
 
-📁 **Purpose**  
-- Personal device synchronization  
-- File exchange with friends  
-- Backup and versioning  
-
-⚠️ **Note:** This is primarily a working directory rather than a polished showcase. Files may be in-progress, experimental, or unorganized.
-
-Feel free to browse comment or issue if you're interested, but keep in mind it's mostly for practical use. 🚀
+> [!NOTE]
+> This is more of a working/exchange directory than a finished showcase. State of projects, files and organisation reflect that accordingly  

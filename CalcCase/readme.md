@@ -1,0 +1,1 @@
+spannverschluss mit 0.93% flowrate in petg gedruckt
